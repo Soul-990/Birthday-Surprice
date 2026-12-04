@@ -27,10 +27,11 @@ const CONFIG = {
             + "Thank you for every laugh, every late-night talk, and every moment you stood by me. You make my world brighter just by being in it.\n\n"
             + "I hope this year brings you endless joy, beautiful surprises, and every wish you have ever made. You deserve the very best.\n\n"
             + "I am so grateful to have you as my friend.",
-  letterSignature: 'With all my love, technically i dont have but still just for fun,',
+  letterSignature: 'long ago a genius once said that the best way to end friendship is to make that friend feel special then left them, but i dont have time of this kind of things.',
   letterTwist: [
-    "I'm Soul Emperor, also known as Arceus, the destroyer of 9th dimension, the conqueror of the abyss, hereby officially announce the end of our friendship because you are too annoying, hmph!",
-    "I hope we never ever meet again, hehehe... bye bye, good bye!"
+    "I'm Soul Emperor, also known as Arceus, the mastermind of all problems, the conqueror of every Games, hereby officially announce the end of our friendship because you are too annoying, hmph!",
+    "I hope you know the real reason why i ended our frienship if you dont know than this is your problem, dont mind me i just dont like prople who only care about themselves.",
+    "I hope we never ever meet again, this is end of over friendship. Bye Bye, Good Bye!"
   ],
 
   musicFile: 'assets/music/birthday.mp3',
